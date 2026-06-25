@@ -20,7 +20,7 @@ enum ProductStatus: string
         };
     }
 
-    
+
 
     // Warna Bootstrap badge
     public function color(): string
